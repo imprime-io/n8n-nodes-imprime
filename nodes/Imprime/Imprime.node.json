@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-imprime.imprime",
+	"node": "@imprime/n8n-nodes-imprime.imprime",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity", "Marketing & Content"],

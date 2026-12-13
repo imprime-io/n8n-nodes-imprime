@@ -1,4 +1,4 @@
-# n8n-nodes-imprime
+# @imprime/n8n-nodes-imprime
 
 This is an n8n community node. It lets you use [Imprime](https://imprime.io) in your n8n workflows.
 
@@ -22,7 +22,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 
 1. Go to **Settings > Community Nodes**.
 2. Select **Install**.
-3. Enter `n8n-nodes-imprime` and confirm.
+3. Enter `@imprime/n8n-nodes-imprime` and confirm.
 
 The node then appears as **Imprime** in the nodes panel.
 

@@ -1,5 +1,5 @@
 {
-	"name": "n8n-nodes-imprime",
+	"name": "@imprime/n8n-nodes-imprime",
 	"version": "0.1.0",
 	"description": "n8n node to generate PDFs from Imprime templates, one per item, with the workflow data as variables",
 	"license": "MIT",
@@ -33,6 +33,9 @@
 	"files": [
 		"dist"
 	],
+	"publishConfig": {
+		"access": "public"
+	},
 	"n8n": {
 		"n8nNodesApiVersion": 1,
 		"strict": true,
