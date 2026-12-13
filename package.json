@@ -1,0 +1,56 @@
+{
+	"name": "n8n-nodes-imprime",
+	"version": "0.1.0",
+	"description": "n8n node to generate PDFs from Imprime templates, one per item, with the workflow data as variables",
+	"license": "MIT",
+	"homepage": "https://github.com/RemiDufeu/n8n-nodes-imprime#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"imprime",
+		"pdf",
+		"pdf-generation",
+		"document-generation",
+		"template"
+	],
+	"author": {
+		"name": "Rémi Dufeu",
+		"email": "remi.dufeu@adenes.eu"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/RemiDufeu/n8n-nodes-imprime.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ImprimeApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Imprime/Imprime.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
