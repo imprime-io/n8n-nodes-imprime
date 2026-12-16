@@ -1,6 +1,6 @@
 {
 	"name": "@imprime/n8n-nodes-imprime",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"description": "n8n node to generate PDFs from Imprime templates, one per item, with the workflow data as variables",
 	"license": "MIT",
 	"homepage": "https://github.com/imprime-io/n8n-nodes-imprime#readme",
@@ -15,7 +15,7 @@
 	],
 	"author": {
 		"name": "Rémi Dufeu",
-		"email": "dufeu.remi@gmail.com"
+		"email": "contact@imprime.io"
 	},
 	"repository": {
 		"type": "git",

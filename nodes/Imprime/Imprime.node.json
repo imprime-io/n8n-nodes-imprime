@@ -7,12 +7,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/imprime-io/n8n-nodes-imprime?tab=readme-ov-file#credentials"
+				"url": "https://imprime.io/docs/n8n/setup/#connect-your-account"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://github.com/imprime-io/n8n-nodes-imprime?tab=readme-ov-file"
+				"url": "https://imprime.io/docs/n8n/setup/"
 			}
 		]
 	}
